@@ -1,0 +1,241 @@
+booking_id,booking_date,check_in_date,check_out_date,property,booking_channel,room_type,market_segment,booking_status,rooms_booked,lead_time_days,daily_rate,total_revenue,room_revenue,fnb_revenue,guest_satisfaction,rooms_available
+BK0001,2026-01-10,2026-01-15,2026-01-20,Airport Haven,OTA,Deluxe,Business,Cancelled,1,5,174.30,0.00,0.00,0.00,,95
+BK0002,2026-02-18,2026-02-24,2026-03-01,Airport Haven,Direct,Standard,Business,Checked Out,1,6,161.90,935.19,809.50,125.69,4.45,95
+BK0003,2025-11-26,2026-01-21,2026-01-25,Downtown Grand,Corporate,Standard,Business,Checked Out,1,56,131.75,620.51,527.00,93.51,4.18,180
+BK0004,2025-11-07,2026-01-06,2026-01-09,Lakeside Suites,Travel Agent,Standard,Group,Checked Out,2,60,145.00,1072.48,870.00,202.48,3.85,120
+BK0005,2026-01-26,2026-02-07,2026-02-09,Downtown Grand,Travel Agent,Suite,Group,Checked Out,2,12,266.00,1252.16,1064.00,188.16,4.54,180
+BK0006,2026-03-18,2026-03-29,2026-04-02,Airport Haven,OTA,Deluxe,Business,Checked Out,1,11,186.30,952.61,745.20,207.41,4.5,95
+BK0007,2025-12-17,2026-01-29,2026-02-01,Airport Haven,OTA,Deluxe,Leisure,Cancelled,1,43,194.30,0.00,0.00,0.00,,95
+BK0008,2025-12-11,2026-01-09,2026-01-13,Lakeside Suites,Corporate,Suite,Leisure,Checked Out,1,29,255.25,1288.04,1021.00,267.04,4.51,120
+BK0009,2026-01-15,2026-02-03,2026-02-07,Downtown Grand,Corporate,Standard,Leisure,Cancelled,1,19,150.75,0.00,0.00,0.00,,180
+BK0010,2026-01-10,2026-01-29,2026-01-31,Lakeside Suites,Direct,Standard,Business,Cancelled,1,19,145.90,0.00,0.00,0.00,,120
+BK0011,2026-02-14,2026-02-24,2026-03-01,Airport Haven,Travel Agent,Standard,Leisure,Checked Out,1,10,133.00,817.18,665.00,152.18,3.93,95
+BK0012,2025-12-21,2026-02-04,2026-02-07,Airport Haven,Travel Agent,Standard,Business,Checked Out,1,45,165.00,614.75,495.00,119.75,4.36,95
+BK0013,2026-02-10,2026-03-22,2026-03-24,Downtown Grand,OTA,Deluxe,Leisure,Checked Out,1,40,169.30,411.68,338.60,73.08,4.34,180
+BK0014,2026-01-06,2026-02-16,2026-02-20,Downtown Grand,Direct,Standard,Business,Checked Out,1,41,139.90,714.32,559.60,154.72,4.39,180
+BK0015,2025-11-16,2026-01-17,2026-01-22,Downtown Grand,Travel Agent,Suite,Business,In House,1,62,255.00,1573.44,1275.00,298.44,,180
+BK0016,2026-02-06,2026-03-27,2026-03-28,Lakeside Suites,Direct,Standard,Leisure,Checked Out,1,49,156.90,176.26,156.90,19.36,4.41,120
+BK0017,2026-01-27,2026-01-29,2026-01-30,Airport Haven,OTA,Standard,Leisure,Checked Out,1,2,151.10,170.95,151.10,19.85,4.06,95
+BK0018,2026-02-03,2026-03-04,2026-03-08,Airport Haven,Travel Agent,Standard,Leisure,Checked Out,1,29,159.00,731.70,636.00,95.70,3.91,95
+BK0019,2025-12-21,2026-02-15,2026-02-16,Lakeside Suites,Direct,Standard,Group,Checked Out,1,56,160.90,198.96,160.90,38.06,4.68,120
+BK0020,2026-01-06,2026-02-01,2026-02-05,Downtown Grand,Travel Agent,Standard,Business,Checked Out,1,26,148.00,745.87,592.00,153.87,3.88,180
+BK0021,2026-01-05,2026-01-13,2026-01-15,Airport Haven,Direct,Deluxe,Leisure,In House,1,8,186.70,442.49,373.40,69.09,,95
+BK0022,2025-12-06,2026-01-28,2026-01-31,Lakeside Suites,Direct,Suite,Business,In House,1,53,277.10,969.00,831.30,137.70,,120
+BK0023,2026-01-08,2026-03-13,2026-03-18,Airport Haven,Direct,Standard,Business,Checked Out,1,64,138.90,860.96,694.50,166.46,3.86,95
+BK0024,2025-12-27,2026-03-03,2026-03-04,Airport Haven,Direct,Suite,Leisure,In House,1,66,259.10,293.03,259.10,33.93,,95
+BK0025,2026-02-24,2026-03-28,2026-03-29,Downtown Grand,OTA,Standard,Group,Checked Out,1,32,156.10,191.25,156.10,35.15,4.42,180
+BK0026,2026-01-06,2026-02-03,2026-02-06,Lakeside Suites,Corporate,Deluxe,Business,Checked Out,1,28,192.75,676.89,578.25,98.64,4.63,120
+BK0027,2025-11-03,2026-01-02,2026-01-04,Downtown Grand,Direct,Deluxe,Leisure,Checked Out,1,60,208.70,485.20,417.40,67.80,4.83,180
+BK0028,2025-12-14,2026-02-01,2026-02-06,Downtown Grand,Corporate,Standard,Business,Checked Out,1,49,125.75,771.39,628.75,142.64,4.41,180
+BK0029,2025-12-26,2026-01-14,2026-01-17,Airport Haven,OTA,Standard,Group,Checked Out,2,19,143.10,1056.08,858.60,197.48,4.74,95
+BK0030,2026-01-29,2026-03-04,2026-03-07,Airport Haven,Direct,Suite,Leisure,Checked Out,1,34,250.10,840.76,750.30,90.46,4.65,95
+BK0031,2026-01-12,2026-02-03,2026-02-04,Airport Haven,Travel Agent,Deluxe,Leisure,Checked Out,1,22,177.00,225.00,177.00,48.00,4.56,95
+BK0032,2026-03-05,2026-03-11,2026-03-12,Downtown Grand,OTA,Deluxe,Leisure,Checked Out,1,6,188.30,221.88,188.30,33.58,4.83,180
+BK0033,2026-01-18,2026-02-15,2026-02-19,Downtown Grand,Corporate,Deluxe,Leisure,Cancelled,1,28,172.75,0.00,0.00,0.00,,180
+BK0034,2025-12-28,2026-01-21,2026-01-25,Downtown Grand,Corporate,Suite,Business,Cancelled,1,24,245.25,0.00,0.00,0.00,,180
+BK0035,2026-01-06,2026-01-21,2026-01-25,Lakeside Suites,Travel Agent,Standard,Business,Checked Out,1,15,155.00,724.67,620.00,104.67,4.67,120
+BK0036,2026-01-24,2026-01-29,2026-02-01,Downtown Grand,Corporate,Deluxe,Business,Cancelled,1,5,185.75,0.00,0.00,0.00,,180
+BK0037,2026-01-13,2026-03-07,2026-03-08,Airport Haven,Corporate,Deluxe,Leisure,In House,1,53,179.75,206.46,179.75,26.71,,95
+BK0038,2025-12-21,2026-01-05,2026-01-10,Lakeside Suites,Corporate,Deluxe,Business,Checked Out,1,15,170.75,1008.82,853.75,155.07,4.43,120
+BK0039,2025-11-10,2026-01-06,2026-01-09,Lakeside Suites,OTA,Standard,Group,Checked Out,1,57,150.10,552.13,450.30,101.83,3.94,120
+BK0040,2026-01-24,2026-03-06,2026-03-08,Lakeside Suites,Corporate,Deluxe,Business,Checked Out,1,41,189.75,465.41,379.50,85.91,4.22,120
+BK0041,2025-12-14,2026-01-23,2026-01-27,Airport Haven,Corporate,Standard,Leisure,Checked Out,1,40,145.75,696.33,583.00,113.33,4.29,95
+BK0042,2026-01-04,2026-03-07,2026-03-10,Downtown Grand,OTA,Deluxe,Group,Checked Out,2,62,174.30,1308.24,1045.80,262.44,4.63,180
+BK0043,2026-01-10,2026-02-09,2026-02-13,Airport Haven,Direct,Deluxe,Business,Checked Out,1,30,180.70,862.20,722.80,139.40,4.77,95
+BK0044,2025-12-05,2026-01-25,2026-01-26,Airport Haven,Direct,Standard,Business,No Show,1,51,162.90,0.00,0.00,0.00,,95
+BK0045,2025-11-16,2026-01-23,2026-01-27,Downtown Grand,Direct,Standard,Leisure,Checked Out,1,68,155.90,793.22,623.60,169.62,4.78,180
+BK0046,2026-01-09,2026-03-06,2026-03-10,Airport Haven,OTA,Deluxe,Leisure,Cancelled,1,56,197.30,0.00,0.00,0.00,,95
+BK0047,2025-12-26,2026-02-01,2026-02-02,Lakeside Suites,OTA,Deluxe,Leisure,Checked Out,1,37,187.30,216.80,187.30,29.50,4.17,120
+BK0048,2025-12-23,2026-01-11,2026-01-12,Airport Haven,OTA,Standard,Business,Checked Out,1,19,156.10,185.01,156.10,28.91,4.4,95
+BK0049,2025-12-11,2026-01-08,2026-01-13,Lakeside Suites,Direct,Deluxe,Business,Cancelled,1,28,200.70,0.00,0.00,0.00,,120
+BK0050,2025-11-15,2026-01-01,2026-01-06,Lakeside Suites,Travel Agent,Standard,Business,Checked Out,1,47,147.00,880.62,735.00,145.62,4.1,120
+BK0051,2025-11-14,2026-01-04,2026-01-08,Lakeside Suites,Travel Agent,Standard,Leisure,Cancelled,1,51,141.00,0.00,0.00,0.00,,120
+BK0052,2026-03-05,2026-03-10,2026-03-14,Airport Haven,Direct,Suite,Leisure,Checked Out,1,5,256.10,1289.41,1024.40,265.01,4.0,95
+BK0053,2026-01-06,2026-02-18,2026-02-22,Lakeside Suites,Travel Agent,Standard,Business,Checked Out,1,43,149.00,747.14,596.00,151.14,4.32,120
+BK0054,2026-03-03,2026-03-11,2026-03-12,Airport Haven,Direct,Suite,Business,Cancelled,1,8,249.10,0.00,0.00,0.00,,95
+BK0055,2026-01-22,2026-01-26,2026-01-31,Downtown Grand,Travel Agent,Deluxe,Business,Checked Out,1,4,186.00,1110.80,930.00,180.80,4.08,180
+BK0056,2026-01-06,2026-01-22,2026-01-23,Lakeside Suites,Corporate,Deluxe,Business,Checked Out,1,16,182.75,221.52,182.75,38.77,4.8,120
+BK0057,2026-01-24,2026-02-20,2026-02-23,Lakeside Suites,OTA,Standard,Leisure,Checked Out,1,27,137.10,513.05,411.30,101.75,4.42,120
+BK0058,2025-12-06,2026-02-14,2026-02-18,Downtown Grand,Corporate,Standard,Business,Checked Out,1,70,156.75,712.83,627.00,85.83,4.86,180
+BK0059,2026-02-07,2026-02-28,2026-03-05,Airport Haven,Corporate,Standard,Leisure,Checked Out,1,21,155.75,930.12,778.75,151.37,4.71,95
+BK0060,2025-12-23,2026-02-04,2026-02-08,Airport Haven,Direct,Suite,Leisure,Checked Out,1,43,263.10,1305.06,1052.40,252.66,4.43,95
+BK0061,2026-01-04,2026-02-18,2026-02-21,Airport Haven,OTA,Standard,Group,Checked Out,2,45,151.10,1055.96,906.60,149.36,4.46,95
+BK0062,2026-03-10,2026-03-13,2026-03-17,Lakeside Suites,OTA,Standard,Business,Cancelled,1,3,145.10,0.00,0.00,0.00,,120
+BK0063,2025-12-28,2026-03-02,2026-03-04,Airport Haven,Corporate,Standard,Business,Checked Out,1,64,144.75,354.99,289.50,65.49,4.21,95
+BK0064,2026-01-22,2026-03-09,2026-03-13,Airport Haven,Corporate,Standard,Leisure,Checked Out,1,46,142.75,667.53,571.00,96.53,4.05,95
+BK0065,2025-12-14,2026-01-25,2026-01-29,Airport Haven,OTA,Standard,Leisure,Checked Out,1,42,147.10,727.22,588.40,138.82,4.87,95
+BK0066,2026-02-08,2026-03-18,2026-03-20,Airport Haven,Corporate,Suite,Leisure,Checked Out,1,38,249.25,559.45,498.50,60.95,4.39,95
+BK0067,2025-12-29,2026-01-06,2026-01-10,Lakeside Suites,OTA,Deluxe,Leisure,Checked Out,1,8,175.30,883.26,701.20,182.06,4.43,120
+BK0068,2026-01-04,2026-03-03,2026-03-04,Lakeside Suites,Corporate,Standard,Group,In House,3,58,129.75,460.92,389.25,71.67,,120
+BK0069,2026-03-07,2026-03-15,2026-03-17,Downtown Grand,Corporate,Standard,Leisure,Checked Out,1,8,132.75,321.07,265.50,55.57,4.26,180
+BK0070,2026-02-19,2026-03-21,2026-03-26,Airport Haven,Travel Agent,Deluxe,Business,Checked Out,1,30,200.00,1168.86,1000.00,168.86,4.48,95
+BK0071,2025-12-16,2026-01-13,2026-01-15,Airport Haven,Direct,Deluxe,Business,Checked Out,1,28,180.70,413.82,361.40,52.42,4.25,95
+BK0072,2026-01-15,2026-03-18,2026-03-22,Airport Haven,Corporate,Standard,Business,Checked Out,1,62,129.75,638.36,519.00,119.36,4.82,95
+BK0073,2026-02-18,2026-03-17,2026-03-19,Airport Haven,OTA,Standard,Leisure,No Show,1,27,134.10,0.00,0.00,0.00,,95
+BK0074,2025-12-12,2026-01-22,2026-01-26,Downtown Grand,Corporate,Deluxe,Leisure,Checked Out,1,41,182.75,900.56,731.00,169.56,4.84,180
+BK0075,2026-01-05,2026-03-11,2026-03-16,Airport Haven,Travel Agent,Standard,Leisure,Cancelled,1,65,149.00,0.00,0.00,0.00,,95
+BK0076,2025-12-12,2026-01-12,2026-01-15,Downtown Grand,Direct,Suite,Leisure,In House,1,31,250.10,931.95,750.30,181.65,,180
+BK0077,2025-12-24,2026-03-02,2026-03-06,Downtown Grand,OTA,Deluxe,Group,In House,3,68,174.30,2499.88,2091.60,408.28,,180
+BK0078,2025-12-31,2026-02-12,2026-02-15,Lakeside Suites,Corporate,Deluxe,Group,Checked Out,3,43,188.75,2123.73,1698.75,424.98,4.41,120
+BK0079,2025-12-01,2026-01-12,2026-01-13,Lakeside Suites,Travel Agent,Standard,Business,Cancelled,1,42,162.00,0.00,0.00,0.00,,120
+BK0080,2025-12-12,2026-01-07,2026-01-08,Lakeside Suites,Travel Agent,Standard,Leisure,Checked Out,1,26,146.00,169.76,146.00,23.76,3.94,120
+BK0081,2025-12-24,2026-02-26,2026-02-27,Lakeside Suites,OTA,Standard,Group,Checked Out,2,64,156.10,354.32,312.20,42.12,4.89,120
+BK0082,2026-02-12,2026-03-01,2026-03-04,Downtown Grand,Corporate,Deluxe,Business,Checked Out,1,17,189.75,713.59,569.25,144.34,4.88,180
+BK0083,2026-02-08,2026-02-28,2026-03-04,Downtown Grand,OTA,Standard,Group,Cancelled,2,20,151.10,0.00,0.00,0.00,,180
+BK0084,2026-02-02,2026-02-04,2026-02-08,Airport Haven,Travel Agent,Standard,Business,Cancelled,1,2,163.00,0.00,0.00,0.00,,95
+BK0085,2025-12-24,2026-02-12,2026-02-14,Lakeside Suites,OTA,Standard,Business,In House,1,50,154.10,356.70,308.20,48.50,,120
+BK0086,2025-11-25,2026-01-06,2026-01-08,Lakeside Suites,Travel Agent,Deluxe,Leisure,Checked Out,1,42,204.00,519.94,408.00,111.94,3.94,120
+BK0087,2026-01-29,2026-02-12,2026-02-14,Airport Haven,Travel Agent,Suite,Business,Checked Out,1,14,269.00,677.53,538.00,139.53,4.87,95
+BK0088,2026-01-26,2026-03-02,2026-03-07,Downtown Grand,Direct,Standard,Leisure,Cancelled,1,35,159.90,0.00,0.00,0.00,,180
+BK0089,2026-01-17,2026-03-22,2026-03-25,Lakeside Suites,Direct,Suite,Business,Checked Out,1,64,262.10,974.61,786.30,188.31,4.28,120
+BK0090,2026-03-09,2026-03-23,2026-03-24,Downtown Grand,Direct,Standard,Leisure,Checked Out,1,14,153.90,181.19,153.90,27.29,4.27,180
+BK0091,2026-01-14,2026-03-09,2026-03-14,Downtown Grand,OTA,Deluxe,Leisure,Checked Out,1,54,193.30,1178.31,966.50,211.81,4.06,180
+BK0092,2025-12-19,2026-01-19,2026-01-23,Airport Haven,Corporate,Standard,Business,Checked Out,1,31,143.75,706.34,575.00,131.34,3.97,95
+BK0093,2026-01-05,2026-02-14,2026-02-17,Lakeside Suites,Corporate,Deluxe,Business,Checked Out,1,40,175.75,674.83,527.25,147.58,4.74,120
+BK0094,2025-12-12,2026-01-31,2026-02-04,Downtown Grand,Corporate,Deluxe,Leisure,Checked Out,1,50,180.75,810.70,723.00,87.70,4.75,180
+BK0095,2025-11-03,2026-01-07,2026-01-09,Airport Haven,OTA,Deluxe,Group,Checked Out,2,65,181.30,884.27,725.20,159.07,4.55,95
+BK0096,2026-03-07,2026-03-26,2026-03-27,Airport Haven,Direct,Deluxe,Group,Checked Out,3,19,199.70,741.19,599.10,142.09,3.9,95
+BK0097,2025-12-18,2026-02-11,2026-02-14,Lakeside Suites,Corporate,Standard,Business,Checked Out,1,55,135.75,472.86,407.25,65.61,4.71,120
+BK0098,2025-12-24,2026-02-07,2026-02-09,Lakeside Suites,Direct,Deluxe,Leisure,Checked Out,1,45,201.70,514.24,403.40,110.84,4.69,120
+BK0099,2025-11-21,2026-01-12,2026-01-15,Lakeside Suites,Travel Agent,Standard,Leisure,Checked Out,1,52,157.00,589.50,471.00,118.50,4.83,120
+BK0100,2026-02-25,2026-03-28,2026-03-30,Downtown Grand,Corporate,Standard,Leisure,No Show,1,31,129.75,0.00,0.00,0.00,,180
+BK0101,2026-01-20,2026-03-01,2026-03-04,Airport Haven,Direct,Deluxe,Business,In House,1,40,207.70,709.45,623.10,86.35,,95
+BK0102,2026-02-19,2026-03-10,2026-03-12,Downtown Grand,Travel Agent,Standard,Business,Checked Out,1,19,159.00,389.48,318.00,71.48,4.72,180
+BK0103,2026-01-16,2026-02-22,2026-02-24,Airport Haven,Travel Agent,Standard,Business,Checked Out,1,37,156.00,354.40,312.00,42.40,4.55,95
+BK0104,2026-02-05,2026-03-24,2026-03-28,Airport Haven,Direct,Standard,Business,In House,1,47,140.90,691.00,563.60,127.40,,95
+BK0105,2026-03-19,2026-03-23,2026-03-25,Airport Haven,OTA,Standard,Business,Cancelled,1,4,134.10,0.00,0.00,0.00,,95
+BK0106,2025-12-29,2026-01-27,2026-02-01,Airport Haven,OTA,Deluxe,Business,Cancelled,1,29,169.30,0.00,0.00,0.00,,95
+BK0107,2026-01-01,2026-01-19,2026-01-20,Lakeside Suites,Direct,Standard,Leisure,Checked Out,1,18,143.90,161.51,143.90,17.61,4.67,120
+BK0108,2026-02-02,2026-03-17,2026-03-22,Downtown Grand,OTA,Standard,Business,Cancelled,1,43,137.10,0.00,0.00,0.00,,180
+BK0109,2025-11-08,2026-01-09,2026-01-11,Airport Haven,Direct,Standard,Business,Checked Out,1,62,137.90,340.99,275.80,65.19,4.8,95
+BK0110,2026-01-27,2026-03-08,2026-03-12,Airport Haven,Direct,Standard,Group,In House,3,40,141.90,2040.71,1702.80,337.91,,95
+BK0111,2025-12-29,2026-01-10,2026-01-15,Lakeside Suites,OTA,Standard,Business,Checked Out,1,12,150.10,886.30,750.50,135.80,4.46,120
+BK0112,2025-12-24,2026-02-28,2026-03-05,Lakeside Suites,Direct,Deluxe,Business,Cancelled,1,66,189.70,0.00,0.00,0.00,,120
+BK0113,2026-01-27,2026-02-27,2026-02-28,Lakeside Suites,Travel Agent,Standard,Leisure,Checked Out,1,31,153.00,181.81,153.00,28.81,4.53,120
+BK0114,2025-11-19,2026-01-20,2026-01-23,Lakeside Suites,Direct,Standard,Leisure,Checked Out,1,62,143.90,521.93,431.70,90.23,4.45,120
+BK0115,2026-01-28,2026-03-13,2026-03-14,Airport Haven,Travel Agent,Deluxe,Business,Cancelled,1,44,191.00,0.00,0.00,0.00,,95
+BK0116,2025-12-24,2026-02-09,2026-02-11,Airport Haven,OTA,Standard,Leisure,Checked Out,1,47,136.10,320.11,272.20,47.91,4.41,95
+BK0117,2026-01-06,2026-02-05,2026-02-08,Downtown Grand,Direct,Deluxe,Leisure,Checked Out,1,30,177.70,612.46,533.10,79.36,4.57,180
+BK0118,2025-12-29,2026-02-13,2026-02-14,Lakeside Suites,Travel Agent,Standard,Group,Checked Out,1,46,146.00,172.31,146.00,26.31,4.3,120
+BK0119,2026-01-07,2026-02-17,2026-02-19,Downtown Grand,Direct,Deluxe,Leisure,No Show,1,41,186.70,0.00,0.00,0.00,,180
+BK0120,2025-12-26,2026-01-07,2026-01-11,Airport Haven,Travel Agent,Standard,Leisure,Checked Out,1,12,150.00,692.69,600.00,92.69,4.36,95
+BK0121,2026-02-09,2026-02-25,2026-02-28,Lakeside Suites,Travel Agent,Standard,Leisure,Checked Out,1,16,135.00,467.89,405.00,62.89,4.88,120
+BK0122,2025-12-04,2026-01-01,2026-01-04,Downtown Grand,OTA,Standard,Business,Cancelled,1,28,150.10,0.00,0.00,0.00,,180
+BK0123,2025-10-28,2026-01-01,2026-01-03,Downtown Grand,Travel Agent,Deluxe,Business,Checked Out,1,65,205.00,495.85,410.00,85.85,4.53,180
+BK0124,2025-11-19,2026-01-10,2026-01-11,Lakeside Suites,Direct,Suite,Business,Checked Out,1,52,268.10,324.97,268.10,56.87,4.43,120
+BK0125,2026-01-27,2026-03-23,2026-03-28,Airport Haven,Corporate,Standard,Business,Checked Out,1,55,154.75,969.60,773.75,195.85,4.81,95
+BK0126,2026-02-10,2026-02-25,2026-02-28,Downtown Grand,Direct,Standard,Leisure,Checked Out,1,15,156.90,543.87,470.70,73.17,4.66,180
+BK0127,2026-02-19,2026-03-07,2026-03-09,Downtown Grand,Corporate,Standard,Business,Checked Out,1,16,140.75,319.91,281.50,38.41,4.08,180
+BK0128,2026-02-26,2026-03-19,2026-03-23,Downtown Grand,OTA,Deluxe,Leisure,In House,1,21,198.30,984.13,793.20,190.93,,180
+BK0129,2026-01-15,2026-02-27,2026-03-03,Airport Haven,OTA,Suite,Leisure,Checked Out,1,43,265.90,1298.68,1063.60,235.08,4.68,95
+BK0130,2025-11-22,2026-01-08,2026-01-11,Airport Haven,Travel Agent,Standard,Business,Checked Out,1,47,151.00,512.92,453.00,59.92,4.75,95
+BK0131,2026-01-13,2026-03-20,2026-03-25,Downtown Grand,Direct,Standard,Leisure,Checked Out,1,66,147.90,866.28,739.50,126.78,4.32,180
+BK0132,2025-11-10,2026-01-08,2026-01-10,Downtown Grand,Corporate,Standard,Group,In House,1,59,127.75,296.29,255.50,40.79,,180
+BK0133,2025-12-19,2026-02-26,2026-03-02,Lakeside Suites,Corporate,Standard,Business,No Show,1,69,151.75,0.00,0.00,0.00,,120
+BK0134,2026-03-20,2026-03-28,2026-04-02,Lakeside Suites,Direct,Deluxe,Leisure,Checked Out,1,8,200.70,1169.54,1003.50,166.04,4.6,120
+BK0135,2026-02-26,2026-03-19,2026-03-22,Airport Haven,OTA,Standard,Leisure,No Show,1,21,155.10,0.00,0.00,0.00,,95
+BK0136,2026-03-06,2026-03-18,2026-03-23,Downtown Grand,Corporate,Standard,Business,Cancelled,1,12,130.75,0.00,0.00,0.00,,180
+BK0137,2026-01-30,2026-03-27,2026-03-29,Airport Haven,Corporate,Standard,Business,Checked Out,1,56,146.75,373.22,293.50,79.72,4.33,95
+BK0138,2025-12-28,2026-01-18,2026-01-23,Downtown Grand,Direct,Standard,Leisure,Checked Out,1,21,137.90,845.26,689.50,155.76,4.76,180
+BK0139,2025-11-28,2026-01-17,2026-01-18,Airport Haven,OTA,Standard,Business,Cancelled,1,50,156.10,0.00,0.00,0.00,,95
+BK0140,2026-02-24,2026-03-28,2026-03-30,Lakeside Suites,Travel Agent,Suite,Leisure,Checked Out,1,32,262.00,667.84,524.00,143.84,4.66,120
+BK0141,2025-12-21,2026-02-17,2026-02-21,Downtown Grand,Travel Agent,Standard,Business,Checked Out,1,58,143.00,715.40,572.00,143.40,4.68,180
+BK0142,2026-01-25,2026-02-02,2026-02-05,Downtown Grand,Direct,Deluxe,Group,Checked Out,1,8,181.70,677.07,545.10,131.97,4.1,180
+BK0143,2025-11-23,2026-01-19,2026-01-23,Airport Haven,Travel Agent,Standard,Group,No Show,1,57,136.00,0.00,0.00,0.00,,95
+BK0144,2026-01-16,2026-03-06,2026-03-07,Lakeside Suites,Corporate,Standard,Group,Checked Out,2,49,146.75,365.88,293.50,72.38,3.95,120
+BK0145,2026-02-11,2026-03-02,2026-03-03,Lakeside Suites,Direct,Deluxe,Leisure,No Show,1,19,192.70,0.00,0.00,0.00,,120
+BK0146,2025-11-12,2026-01-20,2026-01-21,Downtown Grand,OTA,Standard,Leisure,Checked Out,1,69,145.10,172.26,145.10,27.16,4.67,180
+BK0147,2025-12-24,2026-01-09,2026-01-14,Lakeside Suites,Direct,Deluxe,Leisure,Checked Out,1,16,191.70,1183.72,958.50,225.22,4.12,120
+BK0148,2026-02-01,2026-03-20,2026-03-23,Downtown Grand,Direct,Standard,Business,Checked Out,1,47,139.90,534.09,419.70,114.39,4.4,180
+BK0149,2026-03-08,2026-03-12,2026-03-15,Airport Haven,Travel Agent,Standard,Leisure,In House,1,4,134.00,473.21,402.00,71.21,,95
+BK0150,2026-01-13,2026-02-14,2026-02-17,Downtown Grand,Corporate,Deluxe,Leisure,Checked Out,1,32,184.75,692.90,554.25,138.65,3.99,180
+BK0151,2025-12-28,2026-03-01,2026-03-05,Airport Haven,Direct,Deluxe,Leisure,Checked Out,1,63,178.70,834.14,714.80,119.34,3.85,95
+BK0152,2025-11-25,2026-01-06,2026-01-08,Downtown Grand,Travel Agent,Suite,Leisure,Checked Out,1,42,261.00,614.45,522.00,92.45,4.66,180
+BK0153,2026-01-07,2026-02-12,2026-02-16,Airport Haven,Travel Agent,Standard,Business,Cancelled,1,36,154.00,0.00,0.00,0.00,,95
+BK0154,2025-12-30,2026-03-05,2026-03-09,Downtown Grand,Corporate,Standard,Leisure,Cancelled,1,65,130.75,0.00,0.00,0.00,,180
+BK0155,2026-02-22,2026-03-19,2026-03-22,Lakeside Suites,Direct,Standard,Business,Checked Out,1,25,154.90,553.62,464.70,88.92,4.59,120
+BK0156,2026-01-31,2026-03-30,2026-04-03,Downtown Grand,Corporate,Standard,Business,Checked Out,1,58,142.75,697.94,571.00,126.94,4.67,180
+BK0157,2025-11-18,2026-01-10,2026-01-12,Downtown Grand,OTA,Standard,Leisure,In House,1,53,158.10,355.90,316.20,39.70,,180
+BK0158,2025-12-14,2026-01-31,2026-02-03,Downtown Grand,Direct,Standard,Group,Checked Out,3,48,158.90,1703.29,1430.10,273.19,3.88,180
+BK0159,2026-01-20,2026-03-09,2026-03-10,Downtown Grand,OTA,Standard,Leisure,In House,1,48,141.10,169.30,141.10,28.20,,180
+BK0160,2026-02-24,2026-03-13,2026-03-18,Lakeside Suites,Travel Agent,Standard,Business,Checked Out,1,17,151.00,929.43,755.00,174.43,4.9,120
+BK0161,2025-12-28,2026-01-16,2026-01-19,Downtown Grand,Travel Agent,Suite,Leisure,In House,1,19,265.00,980.65,795.00,185.65,,180
+BK0162,2026-01-31,2026-03-11,2026-03-12,Airport Haven,OTA,Suite,Group,Cancelled,2,39,249.90,0.00,0.00,0.00,,95
+BK0163,2025-11-27,2026-01-31,2026-02-05,Downtown Grand,Corporate,Standard,Leisure,Checked Out,1,65,133.75,814.48,668.75,145.73,3.89,180
+BK0164,2025-12-19,2026-02-20,2026-02-23,Lakeside Suites,Direct,Standard,Leisure,Checked Out,1,63,139.90,500.28,419.70,80.58,4.55,120
+BK0165,2025-12-23,2026-01-17,2026-01-22,Lakeside Suites,Direct,Deluxe,Business,Cancelled,1,25,185.70,0.00,0.00,0.00,,120
+BK0166,2025-12-31,2026-01-22,2026-01-27,Lakeside Suites,Corporate,Standard,Leisure,In House,1,22,143.75,902.28,718.75,183.53,,120
+BK0167,2025-12-20,2026-01-26,2026-01-28,Lakeside Suites,Direct,Standard,Business,Checked Out,1,37,144.90,332.51,289.80,42.71,4.49,120
+BK0168,2026-02-06,2026-02-13,2026-02-18,Airport Haven,Direct,Deluxe,Business,In House,1,7,192.70,1179.50,963.50,216.00,,95
+BK0169,2026-02-18,2026-02-23,2026-02-26,Airport Haven,Corporate,Standard,Leisure,Checked Out,1,5,155.75,541.63,467.25,74.38,4.69,95
+BK0170,2025-12-10,2026-02-08,2026-02-12,Lakeside Suites,Travel Agent,Standard,Business,Checked Out,1,60,146.00,685.87,584.00,101.87,3.96,120
+BK0171,2025-12-26,2026-02-10,2026-02-11,Airport Haven,Corporate,Suite,Business,Checked Out,1,46,250.25,289.96,250.25,39.71,3.93,95
+BK0172,2026-01-12,2026-02-01,2026-02-05,Lakeside Suites,Travel Agent,Standard,Business,Cancelled,1,20,148.00,0.00,0.00,0.00,,120
+BK0173,2025-12-31,2026-02-11,2026-02-14,Downtown Grand,Travel Agent,Standard,Business,Checked Out,1,42,164.00,552.86,492.00,60.86,4.84,180
+BK0174,2026-01-27,2026-02-28,2026-03-05,Airport Haven,Direct,Standard,Business,Checked Out,1,32,165.90,966.96,829.50,137.46,3.81,95
+BK0175,2026-02-06,2026-02-25,2026-03-01,Downtown Grand,Travel Agent,Suite,Leisure,Checked Out,1,19,246.00,1191.87,984.00,207.87,4.01,180
+BK0176,2026-01-26,2026-02-06,2026-02-11,Airport Haven,Corporate,Standard,Leisure,Cancelled,1,11,132.75,0.00,0.00,0.00,,95
+BK0177,2025-11-22,2026-01-13,2026-01-17,Downtown Grand,Corporate,Standard,Group,Cancelled,2,52,157.75,0.00,0.00,0.00,,180
+BK0178,2025-12-31,2026-01-06,2026-01-08,Downtown Grand,Travel Agent,Standard,Business,Checked Out,1,6,165.00,376.98,330.00,46.98,4.82,180
+BK0179,2025-11-30,2026-01-21,2026-01-26,Lakeside Suites,Corporate,Suite,Leisure,Checked Out,1,52,262.25,1580.28,1311.25,269.03,4.58,120
+BK0180,2026-02-26,2026-03-02,2026-03-03,Lakeside Suites,Travel Agent,Standard,Leisure,Checked Out,1,4,163.00,189.49,163.00,26.49,4.52,120
+BK0181,2026-02-12,2026-03-15,2026-03-20,Airport Haven,OTA,Deluxe,Leisure,Checked Out,1,31,193.30,1105.33,966.50,138.83,4.55,95
+BK0182,2026-02-27,2026-03-15,2026-03-17,Downtown Grand,Travel Agent,Standard,Business,Checked Out,1,16,159.00,381.69,318.00,63.69,4.47,180
+BK0183,2025-12-20,2026-01-08,2026-01-11,Lakeside Suites,Travel Agent,Standard,Leisure,Checked Out,1,19,144.00,515.61,432.00,83.61,4.39,120
+BK0184,2026-01-11,2026-02-15,2026-02-18,Airport Haven,OTA,Deluxe,Business,Checked Out,1,35,183.30,698.72,549.90,148.82,4.88,95
+BK0185,2025-11-24,2026-01-27,2026-02-01,Lakeside Suites,Corporate,Standard,Business,Checked Out,1,64,149.75,945.91,748.75,197.16,4.23,120
+BK0186,2025-12-11,2026-01-19,2026-01-22,Lakeside Suites,Direct,Standard,Group,Checked Out,3,39,165.90,1723.39,1493.10,230.29,4.71,120
+BK0187,2026-02-05,2026-03-13,2026-03-18,Lakeside Suites,OTA,Standard,Leisure,Checked Out,1,36,144.10,880.50,720.50,160.00,3.86,120
+BK0188,2025-12-12,2026-02-12,2026-02-14,Lakeside Suites,Direct,Standard,Leisure,In House,1,62,161.90,396.48,323.80,72.68,,120
+BK0189,2026-02-04,2026-03-03,2026-03-04,Lakeside Suites,Corporate,Deluxe,Business,Checked Out,1,27,177.75,214.30,177.75,36.55,4.6,120
+BK0190,2025-11-29,2026-01-23,2026-01-27,Downtown Grand,Direct,Suite,Business,In House,1,55,279.10,1283.65,1116.40,167.25,,180
+BK0191,2026-02-01,2026-02-07,2026-02-10,Airport Haven,Direct,Standard,Leisure,No Show,1,6,153.90,0.00,0.00,0.00,,95
+BK0192,2026-01-14,2026-03-24,2026-03-27,Lakeside Suites,Travel Agent,Standard,Group,Checked Out,1,69,143.00,530.66,429.00,101.66,4.51,120
+BK0193,2026-01-21,2026-01-24,2026-01-28,Airport Haven,OTA,Deluxe,Leisure,Checked Out,1,3,196.30,944.16,785.20,158.96,3.9,95
+BK0194,2025-12-19,2026-01-13,2026-01-17,Airport Haven,OTA,Suite,Leisure,Checked Out,1,25,252.90,1205.30,1011.60,193.70,4.09,95
+BK0195,2026-02-05,2026-02-08,2026-02-09,Lakeside Suites,OTA,Standard,Business,Checked Out,1,3,159.10,186.00,159.10,26.90,4.25,120
+BK0196,2026-01-23,2026-02-09,2026-02-11,Airport Haven,Corporate,Deluxe,Group,Checked Out,2,17,193.75,887.00,775.00,112.00,4.62,95
+BK0197,2025-12-24,2026-02-17,2026-02-21,Airport Haven,OTA,Deluxe,Group,Cancelled,1,55,192.30,0.00,0.00,0.00,,95
+BK0198,2026-02-26,2026-03-14,2026-03-16,Downtown Grand,OTA,Standard,Leisure,Checked Out,1,16,140.10,328.53,280.20,48.33,4.37,180
+BK0199,2026-03-01,2026-03-29,2026-04-02,Downtown Grand,Travel Agent,Deluxe,Leisure,Cancelled,1,28,181.00,0.00,0.00,0.00,,180
+BK0200,2025-12-25,2026-02-23,2026-02-27,Airport Haven,Corporate,Deluxe,Leisure,Cancelled,1,60,179.75,0.00,0.00,0.00,,95
+BK0201,2026-01-17,2026-01-28,2026-01-29,Downtown Grand,Direct,Standard,Business,Checked Out,1,11,139.90,178.76,139.90,38.86,4.32,180
+BK0202,2026-01-28,2026-02-22,2026-02-26,Lakeside Suites,Travel Agent,Deluxe,Leisure,Checked Out,1,25,201.00,1012.35,804.00,208.35,4.8,120
+BK0203,2025-12-23,2026-01-11,2026-01-15,Lakeside Suites,OTA,Deluxe,Business,In House,1,19,177.30,876.90,709.20,167.70,,120
+BK0204,2025-12-28,2026-01-01,2026-01-03,Downtown Grand,Travel Agent,Suite,Leisure,Checked Out,1,4,258.00,615.95,516.00,99.95,3.97,180
+BK0205,2026-01-09,2026-01-15,2026-01-16,Downtown Grand,Direct,Deluxe,Business,Checked Out,1,6,182.70,221.99,182.70,39.29,4.29,180
+BK0206,2025-12-05,2026-01-07,2026-01-08,Airport Haven,OTA,Deluxe,Business,Checked Out,1,33,177.30,212.87,177.30,35.57,4.12,95
+BK0207,2026-02-01,2026-03-15,2026-03-17,Airport Haven,Corporate,Deluxe,Leisure,Checked Out,1,42,177.75,421.68,355.50,66.18,4.1,95
+BK0208,2026-02-21,2026-03-17,2026-03-20,Airport Haven,Travel Agent,Deluxe,Business,Checked Out,1,24,197.00,736.23,591.00,145.23,4.15,95
+BK0209,2026-02-01,2026-02-22,2026-02-24,Lakeside Suites,Travel Agent,Standard,Business,Checked Out,1,21,152.00,382.19,304.00,78.19,3.96,120
+BK0210,2025-11-15,2026-01-08,2026-01-11,Lakeside Suites,OTA,Suite,Leisure,Checked Out,1,54,250.90,882.80,752.70,130.10,3.89,120
+BK0211,2026-02-04,2026-02-17,2026-02-22,Lakeside Suites,Direct,Standard,Leisure,Checked Out,1,13,137.90,868.62,689.50,179.12,4.01,120
+BK0212,2026-02-26,2026-03-27,2026-03-29,Airport Haven,Corporate,Standard,Group,Checked Out,1,29,137.75,350.97,275.50,75.47,3.93,95
+BK0213,2026-01-04,2026-02-01,2026-02-05,Lakeside Suites,Corporate,Standard,Business,Cancelled,1,28,154.75,0.00,0.00,0.00,,120
+BK0214,2026-02-06,2026-03-25,2026-03-29,Airport Haven,Travel Agent,Standard,Business,Checked Out,1,47,153.00,774.97,612.00,162.97,4.21,95
+BK0215,2025-12-07,2026-01-06,2026-01-08,Lakeside Suites,Travel Agent,Deluxe,Business,Checked Out,1,30,194.00,448.84,388.00,60.84,4.43,120
+BK0216,2026-01-19,2026-03-05,2026-03-08,Downtown Grand,Travel Agent,Standard,Leisure,Checked Out,1,45,143.00,490.09,429.00,61.09,4.4,180
+BK0217,2026-03-02,2026-03-11,2026-03-12,Downtown Grand,Direct,Standard,Leisure,In House,1,9,135.90,161.18,135.90,25.28,,180
+BK0218,2026-01-20,2026-01-30,2026-02-04,Airport Haven,Travel Agent,Deluxe,Business,Checked Out,1,10,203.00,1243.87,1015.00,228.87,3.82,95
+BK0219,2026-01-17,2026-03-12,2026-03-15,Airport Haven,Corporate,Standard,Leisure,Checked Out,1,54,126.75,456.43,380.25,76.18,4.57,95
+BK0220,2026-01-08,2026-01-23,2026-01-28,Lakeside Suites,OTA,Suite,Leisure,Checked Out,1,15,253.90,1587.43,1269.50,317.93,4.09,120
+BK0221,2025-11-23,2026-01-11,2026-01-13,Lakeside Suites,OTA,Suite,Leisure,In House,1,49,256.90,631.69,513.80,117.89,,120
+BK0222,2026-03-19,2026-03-25,2026-03-26,Downtown Grand,Travel Agent,Standard,Business,Checked Out,1,6,143.00,162.05,143.00,19.05,4.73,180
+BK0223,2026-01-29,2026-02-12,2026-02-15,Airport Haven,OTA,Suite,Group,Checked Out,3,14,239.90,2737.45,2159.10,578.35,4.55,95
+BK0224,2026-03-05,2026-03-11,2026-03-15,Lakeside Suites,Direct,Standard,Group,In House,2,6,139.90,1307.10,1119.20,187.90,,120
+BK0225,2025-12-11,2026-01-31,2026-02-02,Airport Haven,Travel Agent,Deluxe,Leisure,Cancelled,1,51,178.00,0.00,0.00,0.00,,95
+BK0226,2026-02-06,2026-02-14,2026-02-19,Airport Haven,Direct,Standard,Business,Checked Out,1,8,160.90,1025.76,804.50,221.26,4.16,95
+BK0227,2025-12-07,2026-02-04,2026-02-09,Airport Haven,Travel Agent,Standard,Business,Checked Out,1,59,157.00,889.96,785.00,104.96,4.48,95
+BK0228,2025-12-29,2026-01-10,2026-01-13,Downtown Grand,OTA,Standard,Business,Cancelled,1,12,153.10,0.00,0.00,0.00,,180
+BK0229,2026-01-10,2026-01-12,2026-01-13,Downtown Grand,Corporate,Suite,Business,Checked Out,1,2,241.25,286.84,241.25,45.59,4.41,180
+BK0230,2026-02-07,2026-02-22,2026-02-25,Airport Haven,Direct,Standard,Business,Checked Out,1,15,159.90,538.21,479.70,58.51,4.26,95
+BK0231,2026-02-08,2026-03-13,2026-03-16,Downtown Grand,Travel Agent,Deluxe,Business,Checked Out,1,33,192.00,669.86,576.00,93.86,3.96,180
+BK0232,2026-01-19,2026-02-25,2026-02-27,Downtown Grand,Direct,Standard,Leisure,Checked Out,1,37,166.90,405.57,333.80,71.77,4.02,180
+BK0233,2025-12-09,2026-01-18,2026-01-21,Downtown Grand,Travel Agent,Standard,Business,Cancelled,1,40,161.00,0.00,0.00,0.00,,180
+BK0234,2026-02-06,2026-02-25,2026-02-27,Lakeside Suites,OTA,Standard,Leisure,Checked Out,1,19,155.10,395.50,310.20,85.30,4.12,120
+BK0235,2026-01-18,2026-03-23,2026-03-27,Airport Haven,Corporate,Suite,Leisure,Checked Out,1,64,253.25,1153.02,1013.00,140.02,4.42,95
+BK0236,2026-02-14,2026-03-11,2026-03-13,Airport Haven,Travel Agent,Deluxe,Leisure,In House,1,25,201.00,501.55,402.00,99.55,,95
+BK0237,2025-11-16,2026-01-09,2026-01-11,Airport Haven,Corporate,Deluxe,Business,Checked Out,1,54,190.75,475.45,381.50,93.95,3.88,95
+BK0238,2026-01-09,2026-03-03,2026-03-04,Airport Haven,Travel Agent,Standard,Group,Checked Out,2,53,139.00,345.56,278.00,67.56,4.52,95
+BK0239,2026-01-15,2026-01-22,2026-01-25,Lakeside Suites,Travel Agent,Deluxe,Leisure,In House,1,7,200.00,682.17,600.00,82.17,,120
+BK0240,2026-01-04,2026-02-03,2026-02-07,Downtown Grand,OTA,Standard,Leisure,Checked Out,1,30,159.10,791.41,636.40,155.01,4.45,180

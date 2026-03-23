@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-1/
+.env
+.DS_Store
+streamlit.out.log
+streamlit.err.log
